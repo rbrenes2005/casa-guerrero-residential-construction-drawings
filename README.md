@@ -1,4 +1,4 @@
-# casa-g# Casa Guerrero — Residential Construction Drawings
+# Casa Guerrero — Residential Construction Drawings
 
 A complete set of AutoCAD construction drawings developed for a single-family residential house project ("Casa Guerrero"), covering architectural, structural, and MEP (mechanical, electrical, plumbing) documentation.
 
